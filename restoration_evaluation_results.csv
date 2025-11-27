@@ -1,0 +1,11 @@
+Model,Occlusion,Acc_Occluded,Acc_Restored,Improvement_pct
+CNN,diagonal,43.84,55.26,11.41
+SENet,diagonal,40.09,50.3,10.21
+CNN,fog,60.21,61.86,1.65
+SENet,fog,40.24,42.34,2.1
+CNN,horizontal,55.56,62.01,6.46
+SENet,horizontal,53.9,60.21,6.31
+CNN,random,68.77,74.62,5.86
+SENet,random,71.62,67.87,-3.75
+CNN,vertical,65.92,60.36,-5.56
+SENet,vertical,58.86,56.76,-2.1
